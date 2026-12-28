@@ -5,10 +5,10 @@ namespace LMS
 {
     static class DB
     {
-        // apnar server name onujayi ei line change korben
+        
         static string cs = @"Data Source=TKR6\SQLEXPRESS;Initial Catalog=LibraryDB;Integrated Security=True;";
 
-        // values jabe @a, @b, @c ... er order a
+        
         static SqlCommand Cmd(string query, SqlConnection conn, object[] v)
         {
             SqlCommand cmd = new SqlCommand(query, conn);
