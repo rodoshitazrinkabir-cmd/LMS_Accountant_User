@@ -1,0 +1,6 @@
+D:\C#\Uptodate Projects\LMS_Accountant (1)\LMS_Accountant\bin\Debug\LMS_Accountant.exe
+D:\C#\Uptodate Projects\LMS_Accountant (1)\LMS_Accountant\bin\Debug\LMS_Accountant.pdb
+D:\C#\Uptodate Projects\LMS_Accountant (1)\LMS_Accountant\obj\x86\Debug\LMS_Accountant.csproj.AssemblyReference.cache
+D:\C#\Uptodate Projects\LMS_Accountant (1)\LMS_Accountant\obj\x86\Debug\LMS_Accountant.csproj.CoreCompileInputs.cache
+D:\C#\Uptodate Projects\LMS_Accountant (1)\LMS_Accountant\obj\x86\Debug\LMS_Accountant.exe
+D:\C#\Uptodate Projects\LMS_Accountant (1)\LMS_Accountant\obj\x86\Debug\LMS_Accountant.pdb
